@@ -1,0 +1,31 @@
+{
+  "name": "chimeburrow",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "A musical woodland defense game about linking a living orchestra.",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test *.test.ts",
+    "verify": "npm run check && npm test && npm run build",
+    "start": "node build.mjs --serve",
+    "portraits": "node portraits.mjs",
+    "test:browser": "node browser-smoke.mjs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/fraunces": "5.3.2",
+    "@fontsource-variable/nunito": "5.3.1",
+    "@types/three": "0.180.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "typescript": "5.9.3"
+  }
+}
